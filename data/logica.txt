@@ -1,0 +1,14 @@
+FUNDAMENTOS DE LÓGICA PARA IA
+La lógica proposicional estudia las variables que pueden ser verdaderas (V) o falsas (F).
+Operadores principales:
+- Negación (NOT): Invierte el valor.
+- Conjunción (AND): Verdadero solo si ambos son V.
+- Disyunción (OR): Falso solo si ambos son F.
+- Condicional (IF-THEN): Falso solo si el primero es V y el segundo es F.
+
+TABLAS DE VERDAD DE REFERENCIA:
+P | Q | P AND Q | P OR Q | P -> Q
+V | V |    V    |   V    |   V
+V | F |    F    |   V    |   F
+F | V |    F    |   V    |   V
+F | F |    F    |   F    |   V

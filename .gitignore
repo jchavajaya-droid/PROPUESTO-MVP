@@ -1,0 +1,16 @@
+# Seguridad: No subir la API Key
+.env
+
+# Archivos de Python (basura temporal)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# Base de datos local (No es necesario subirla, el profesor la generará)
+db_tutor/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
